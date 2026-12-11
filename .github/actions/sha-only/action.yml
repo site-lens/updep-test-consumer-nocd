@@ -3,4 +3,4 @@ description: A21 probe - SHA pin of the ORIGINAL v1.0.0 commit (tag v1.0.0 has s
 runs:
   using: composite
   steps:
-    - uses: site-lens/updep-test-action@54ac5633da48a30e096a0247946548cf696b8c3f # v1.0.0
+    - uses: site-lens/updep-test-action@e7b2c893c4b974f88da4001acb10d26068262611 # v1.0.0
