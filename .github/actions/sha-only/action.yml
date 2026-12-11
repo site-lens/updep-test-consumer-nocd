@@ -1,0 +1,6 @@
+name: sha-only probe
+description: A21 probe - SHA pin of the ORIGINAL v1.0.0 commit (tag v1.0.0 has since been moved)
+runs:
+  using: composite
+  steps:
+    - uses: site-lens/updep-test-action@54ac5633da48a30e096a0247946548cf696b8c3f # v1.0.0

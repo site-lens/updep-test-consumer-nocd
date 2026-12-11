@@ -6,4 +6,9 @@ updates:
       interval: daily
     cooldown:
       default-days: 0
-# trigger: t2-a20-v102 at 2026-12-11T12:00:12Z
+  - package-ecosystem: github-actions
+    directory: /.github/actions/sha-only
+    schedule:
+      interval: daily
+    cooldown:
+      default-days: 0
